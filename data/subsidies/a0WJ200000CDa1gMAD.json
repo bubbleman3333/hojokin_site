@@ -12,7 +12,7 @@
  "subsidy_rate": "電動農機の販売価格と対応する従来型の農業機械の販売価格の差額の３分の２",
  "subsidy_max_limit": 72000000,
  "acceptance_start_datetime": "2026-07-07T09:00:00Z",
- "acceptance_end_datetime": "2026-11-30T03:00:00Z",
+ "acceptance_end_datetime": "2026-11-30T14:59:00Z",
  "project_end_deadline": "2027-02-27T15:00:00Z",
  "request_reception_presence": "有",
  "is_enable_multiple_request": true,
@@ -41,6 +41,6 @@
  "institution_name": "令和８年度二酸化炭素排出抑制対策事業費等補助金（運輸部門等の脱炭素化に向けた先進的システム社会実装促進事業のうち、農業機械の電動化促進事業）",
  "_meta": {
   "first_seen": "2026-07-07T09:00:00Z",
-  "fetched_at": "2026-09-21T13:12:58Z"
+  "fetched_at": "2026-11-30T22:01:13Z"
  }
 }
