@@ -1,0 +1,55 @@
+{
+ "id": "a0WfQ000004IHhdUAG",
+ "name": "S-00010074",
+ "title": "令和８年度在宅訪問実施薬局における防犯機器等導入支援事業",
+ "subsidy_catch_phrase": null,
+ "detail": "<p><strong style=\"font-size: 14px; color: rgb(0, 111, 173);\">■目的・概要</strong></p><p class=\"ql-indent-1\"><span style=\"font-size: 14px;\">本事業は、在宅医療の現場で薬剤師が患者やその家族から受けるハラスメントの対策として、東京都が防犯機器等の導入を支援することにより、薬剤師が安心して在宅医療に従事できる環境を整えることを目的とする。</span></p><p><br></p><p><strong style=\"font-size: 14px; color: rgb(0, 111, 173);\">■対象事業者</strong></p><p class=\"ql-indent-1\"><span style=\"font-size: 14px;\">都内に開設している薬局。ただし、以下の条件を満たす場合に限る。</span></p><p class=\"ql-indent-1\"><span style=\"font-size: 14px;\">・健康保険法第63条第3項第1号に定める保険薬局であること。</span></p><p class=\"ql-indent-1\"><span style=\"font-size: 14px;\">・在宅訪問を実施している薬局であること。</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173); font-size: 14px;\">■手続きの詳細</strong></p><p class=\"ql-indent-1\"><span style=\"font-size: 14px;\">薬務課ホームページはこちら</span></p><p class=\"ql-indent-1\"><span style=\"font-size: 14px;\">　</span><a href=\"https://www.hokeniryo.metro.tokyo.lg.jp/anzen/kenkou_anzen/bouhan\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"font-size: 14px;\">https://www.hokeniryo.metro.tokyo.lg.jp/anzen/kenkou_anzen/bouhan</a></p><p><br></p><p><strong style=\"font-size: 14px; color: rgb(0, 111, 173);\">■問合せ先</strong></p><p class=\"ql-indent-1\"><span style=\"font-size: 14px;\">東京都在宅訪問薬局における防犯機器等導入支援金問合せ窓口</span></p><p class=\"ql-indent-1\"><span style=\"font-size: 14px;\">受付時間：午前９時から午後５時まで（土日祝日を除く）</span></p><p class=\"ql-indent-1\"><span style=\"font-size: 14px;\">電話番号：０３－６７０５－５１０１</span></p>",
+ "use_purpose": "雇用・職場環境を改善したい / 設備整備・IT導入をしたい",
+ "industry": "医療、福祉",
+ "target_area_search": "東京都",
+ "target_area_detail": null,
+ "target_number_of_employees": "従業員数の制約なし",
+ "subsidy_rate": "1/2",
+ "subsidy_max_limit": 50000,
+ "acceptance_start_datetime": "2026-12-08T15:00:00Z",
+ "acceptance_end_datetime": "2026-12-31T15:00:00Z",
+ "project_end_deadline": null,
+ "request_reception_presence": "有",
+ "is_enable_multiple_request": true,
+ "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004IHhdUAG",
+ "application_guidelines": [
+  {
+   "name": "00_在宅訪問実施薬局における防犯機器等導入支援事業_実施要綱.pdf"
+  }
+ ],
+ "outline_of_grant": [
+  {
+   "name": "01_在宅訪問実施薬局における防犯機器等導入支援事業_交付要綱 .pdf"
+  }
+ ],
+ "application_form": [
+  {
+   "name": "01_別紙1-1_経費所要額調 .xlsx"
+  },
+  {
+   "name": "02_別紙1-2_所要額内訳書 .xlsx"
+  },
+  {
+   "name": "03_（参考様式）_歳入歳出予算（見込）書抄本 .xlsx"
+  },
+  {
+   "name": "04_別紙3-1_実績調書 .xlsx"
+  },
+  {
+   "name": "05_別紙3-2_実績内訳書 .xlsx"
+  },
+  {
+   "name": "06_（参考様式）_歳入歳出決算（見込）書抄本.xlsx"
+  }
+ ],
+ "institution_name": "在宅訪問実施薬局における防犯機器等導入支援事業",
+ "_meta": {
+  "first_seen": "2026-12-01T09:58:54Z",
+  "fetched_at": "2026-12-01T09:58:54Z"
+ }
+}
