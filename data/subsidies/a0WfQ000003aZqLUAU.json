@@ -12,7 +12,7 @@
  "subsidy_rate": "1/2",
  "subsidy_max_limit": 0,
  "acceptance_start_datetime": "2026-09-30T15:00:00Z",
- "acceptance_end_datetime": "2026-11-30T14:59:00Z",
+ "acceptance_end_datetime": "2027-03-31T14:59:00Z",
  "project_end_deadline": "2026-09-30T14:59:00Z",
  "request_reception_presence": "有",
  "is_enable_multiple_request": true,
@@ -28,6 +28,9 @@
    "name": "交付申請必要書類確認表.xlsx"
   },
   {
+   "name": "（第1号様式）補助金交付申請書.docx"
+  },
+  {
    "name": "（第2号様式）事業報告書.xlsx"
   },
   {
@@ -35,14 +38,11 @@
   },
   {
    "name": "（第5号様式）補助金交付請求書.docx"
-  },
-  {
-   "name": "（第1号様式）補助金交付申請書.docx"
   }
  ],
  "institution_name": "成田空港の次代を担う若者の奨学金返還支援事業補助金",
  "_meta": {
   "first_seen": "2026-09-30T15:00:00Z",
-  "fetched_at": "2026-09-30T22:00:34Z"
+  "fetched_at": "2026-12-08T07:09:33Z"
  }
 }
