@@ -12,7 +12,7 @@
  "subsidy_rate": "補助対象経費の2分の1以内",
  "subsidy_max_limit": 1000000,
  "acceptance_start_datetime": "2026-04-01T00:00:00Z",
- "acceptance_end_datetime": "2027-02-28T08:00:00Z",
+ "acceptance_end_datetime": "2026-12-07T08:00:00Z",
  "project_end_deadline": "2027-02-28T14:59:00Z",
  "request_reception_presence": "無",
  "is_enable_multiple_request": true,
@@ -23,6 +23,6 @@
  "institution_name": "岸和田市「市内丸ごとラボ」実証事業推進補助金",
  "_meta": {
   "first_seen": "2026-04-01T00:00:00Z",
-  "fetched_at": "2026-09-21T13:10:42Z"
+  "fetched_at": "2026-12-08T22:00:47Z"
  }
 }
