@@ -12,7 +12,7 @@
  "subsidy_rate": null,
  "subsidy_max_limit": 0,
  "acceptance_start_datetime": "2026-02-05T05:00:00Z",
- "acceptance_end_datetime": "2026-12-17T08:00:00Z",
+ "acceptance_end_datetime": "2026-12-17T15:00:00Z",
  "project_end_deadline": "2030-03-31T03:00:00Z",
  "request_reception_presence": "有",
  "is_enable_multiple_request": true,
@@ -34,6 +34,6 @@
  "institution_name": "中小企業人材確保のための奨学金返還支援事業登録企業募集要項",
  "_meta": {
   "first_seen": "2026-02-05T05:00:00Z",
-  "fetched_at": "2026-09-21T13:28:27Z"
+  "fetched_at": "2026-12-17T22:00:40Z"
  }
 }
