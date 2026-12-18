@@ -1,0 +1,28 @@
+{
+ "id": "a0WfQ000004ewkXUAQ",
+ "name": "S-00010165",
+ "title": "都城市中小企業利子補給金（令和８年度）",
+ "subsidy_catch_phrase": "都城市利子補給",
+ "detail": "<p><strong style=\"color: rgb(0, 111, 173);\">■目的・概要</strong></p><p>中小企業の経営の安定と健全な育成を図るため、都城市市内の中小企業者及び小規模企業者に対し、予算の範囲内で利子補給金を交付します。</p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■根拠法令</strong></p><p>都城市中小企業利子補給制度要綱</p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■利子補給金の種類</strong></p><p>・店舗近代化資金利子補給金</p><p>・商店街活性化資金利子補給金</p><p>・公害防止施設資金利子補給金</p><p>・<span style=\"font-size: 12.8px;\">みやざき再生支援特別貸付利子補給金</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■応募資格・要件</strong></p><p>市内に住所及び事業所を有し、かつ、納期の到来している市税を完納している中小企業者、小規模企業者及び組合で各利子補給金の要件を満たした事業者とします。</p><p><strong style=\"color: rgb(255, 24, 24);\">※対象者には市から文書で通知します。</strong></p><p><strong style=\"color: rgb(255, 24, 24);\">※各利子補給金の要件については、要綱を確認してください。</strong></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■問合せ先</strong></p><p>都城市商工部商工政策課　商工担当</p><p>℡　0986-23-2983</p>",
+ "use_purpose": "資金繰りを改善したい / 設備整備・IT導入をしたい",
+ "industry": "製造業 / サービス業（他に分類されないもの） / 卸売業、小売業 / 宿泊業、飲食サービス業",
+ "target_area_search": "宮崎県",
+ "target_area_detail": "都城市",
+ "target_number_of_employees": "従業員数の制約なし",
+ "subsidy_rate": "補給限度額、補給率は利子補給金の種類によって変わります。詳細については、要綱を確認してください。",
+ "subsidy_max_limit": 0,
+ "acceptance_start_datetime": "2026-12-31T15:00:00Z",
+ "acceptance_end_datetime": "2027-03-01T14:59:00Z",
+ "project_end_deadline": "2027-02-28T15:00:00Z",
+ "request_reception_presence": "有",
+ "is_enable_multiple_request": true,
+ "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004ewkXUAQ",
+ "application_guidelines": [],
+ "outline_of_grant": [],
+ "application_form": [],
+ "institution_name": "都城市中小企業利子補給制度",
+ "_meta": {
+  "first_seen": "2026-12-18T22:00:47Z",
+  "fetched_at": "2026-12-18T22:00:47Z"
+ }
+}
