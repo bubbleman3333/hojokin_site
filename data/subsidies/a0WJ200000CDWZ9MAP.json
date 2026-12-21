@@ -12,8 +12,8 @@
  "subsidy_rate": "公募要領を参照",
  "subsidy_max_limit": 17500000000,
  "acceptance_start_datetime": "2026-04-24T05:00:00Z",
- "acceptance_end_datetime": "2027-01-15T14:59:00Z",
- "project_end_deadline": "2027-01-15T14:59:00Z",
+ "acceptance_end_datetime": "2026-12-31T14:59:00Z",
+ "project_end_deadline": "2026-12-31T14:59:00Z",
  "request_reception_presence": "有",
  "is_enable_multiple_request": true,
  "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDWZ9MAP",
@@ -23,6 +23,6 @@
  "institution_name": "脱炭素成長型経済構造移行推進対策費補助金",
  "_meta": {
   "first_seen": "2026-04-24T05:00:00Z",
-  "fetched_at": "2026-09-21T13:12:58Z"
+  "fetched_at": "2026-12-21T22:01:13Z"
  }
 }
